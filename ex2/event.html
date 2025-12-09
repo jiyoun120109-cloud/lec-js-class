@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <link href="
+    https://cdn.jsdelivr.net/npm/newtil-css@0.2.83/dist/style.min.css
+    " rel="stylesheet"> -->
+    <link rel="stylesheet" href="board.css">
+    <script src="board.js" defer></script>
+    <!-- <script src="calculator.js" defer></script>
+    <script src="slider.js" defer></script> -->
+</head>
+
+<body>
+    <header>
+        <h1>Jiyun's Website</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>Welcome!!</h2>
+        <p>This is a Jiyun's Homepage!</p>
+
+        <section id="calculator">
+            <h1>계산기</h1>
+            <form>
+                <input type="number" name="num1">
+                <input type="number" name="num2">
+                <button type="button">계산</button>
+            </form>
+        </section>
+
+        <section id="board">
+            <!-- ----스트립트로 화면의 박스를 추가,삭제,생성----- -->
+            <h1>게시판</h1>
+            <h2>학습목표: 박스를 추가/삭제/수정/조회 할 수 있다. 동적으로!</h2>
+            <div class="container">
+                <div class="box">황서범</div>
+                <div class="box">조영일</div>
+                <div class="box">김지윤</div>
+                <div class="box">김지윤2</div>
+                
+
+            </div>
+            <div>
+                <input type="text" name="name" placeholder="이름">
+                <input type="color" name="color">
+                <button class="add-button" type="button">추가</button>
+                <button class="load-button" type="button">불러오기</button>
+        </section>
+
+        <section id="slider" class="bd:1 border-color:accent-1">
+            <h1 class="d:none">슬라이드</h1>
+            <div>
+                <button class="n-btn btn-prev">이전</button>
+                <button class="n-btn btn-next">다음</button>
+            </div>
+            <div class="d:flex gap:5 border:1 slider-container" style="width:400px; overflow:hidden;">
+                <div style="position:relative; left:300px;"" class=" d:flex bd:2 bd-color:main-1 slider-wrapper">
+                    <div>
+                        <img src="image/234-200x300.jpg" alt="image">
+                    </div>
+                    <div>
+                        <img src="image/234-200x300.jpg" alt="image">
+                    </div>
+                    <div>
+                        <img src="image/234-200x300.jpg" alt="image">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>Copyright 2025 My Website</p>
+    </footer>
+</body>
+
+</html>

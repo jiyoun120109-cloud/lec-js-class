@@ -1,0 +1,101 @@
+/* ------------------------ */
+#board{
+    /* box */
+    border: 1px solid black;
+    padding: 10px;
+    margin: 10px;
+    /* layout */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    .container {
+        /* content */
+        color: white;
+        /* box */
+        background-color: #AFAFAF;
+        border: 1px solid black;
+        width: 600px;
+        height: 400px;
+        overflow: hidden;
+        position: relative;
+        /* layout */
+        /* display: flex;
+        flex-wrap: wrap;
+        align-content: flex-start; */
+        /* gap: 10px;
+        padding: 10px; */
+    }
+        
+        /* layout */
+    }
+    .box{
+        /* box */
+        background-color: blue;
+        width: 100px;
+        height: 100px;
+        box-sizing: border-box;
+        position:absolute;
+        /* layout */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        /* effect */
+        transition: all 0.6s ease;
+    }
+    .box1,
+    .box:nth-child(1)
+    {
+        left: 250px;
+        top: 0px;
+    }
+    .box2,
+    .box:nth-child(2)
+    {
+        left: 356px;
+        top: 44px;
+    }
+    .box3,
+    .box:nth-child(3)
+    {
+        left: 400px;
+        top: 150px;
+    }
+    .box4,
+    .box:nth-child(4)
+    {
+        left: 356px;
+        top: 256px;
+    }
+    .box5,
+    .box:nth-child(5)
+    {
+        left: 250px;
+        top: 300px;
+       
+    }
+    .box6,
+    .box:nth-child(6)
+    {
+        left: 144px;
+        top: 256px;
+       
+    }
+    .box7,
+    .box:nth-child(7)
+    {
+        left: 100px;
+        top: 150px;
+    }
+    .box8,
+    .box:nth-child(8)
+    {
+        left: 144px;
+        top: 44px;
+    }
+    .box.focus{
+        /* 테두리 */
+        box-sizing: border-box;
+        border: 3px solid black;
+    }
